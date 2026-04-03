@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Ruby - Full Stack Web Developer Portfolio"/>
+  <title>Ruby | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,600;0,700;1,300;1,600&family=DM+Sans:wght@300;400;500;600&family=Fira+Code:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- Loader -->
+  <div class="loader" id="loader">
+    <div class="loader-name">Ruby<span class="dot">.</span></div>
+    <div class="loader-bar"><div class="loader-fill" id="loaderFill"></div></div>
+  </div>
+
+  <!-- Navigation -->
+  <nav id="nav">
+    <a href="#home" class="nav-brand">Ruby<span>.</span></a>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="#home" class="nav-link active">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section id="home" class="hero">
+    <canvas id="particleCanvas"></canvas>
+    <div class="hero-content">
+      <p class="hero-greeting reveal" data-delay="0">Hello, I'm</p>
+      <h1 class="hero-name reveal" data-delay="100">Ruby</h1>
+      <div class="hero-roles reveal" data-delay="200">
+        <span>I build </span>
+        <span class="role-dynamic" id="dynamicText"></span>
+        <span class="cursor-blink">|</span>
+      </div>
+      <p class="hero-bio reveal" data-delay="300">
+        Full Stack Web Developer crafting digital experiences that are fast, beautiful, and built to last.
+      </p>
+      <div class="hero-actions reveal" data-delay="400">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-outline">Let's Talk</a>
+      </div>
+      <div class="hero-social reveal" data-delay="500">
+        <a href="https://github.com" target="_blank" class="social-icon" title="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+        </a>
+        <a href="https://linkedin.com" target="_blank" class="social-icon" title="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        </a>
+        <a href="mailto:ruby@email.com" class="social-icon" title="Email">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 010 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.908 1.528-1.147C21.69 2.28 24 3.434 24 5.457z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <span>Scroll Down</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="about">
+    <div class="container">
+      <div class="section-tag">// about_me</div>
+      <h2 class="section-title">Who is <em>Ruby</em>?</h2>
+      <div class="about-grid">
+        <div class="about-visual">
+          <div class="avatar-wrap">
+            <div class="avatar">R</div>
+            <div class="avatar-ring r1"></div>
+            <div class="avatar-ring r2"></div>
+          </div>
+          <div class="float-badge b1">React.js ⚛️</div>
+          <div class="float-badge b2">Node.js 🟢</div>
+          <div class="float-badge b3">MongoDB 🍃</div>
+        </div>
+        <div class="about-text">
+          <p class="about-intro">I'm a passionate <strong>Full Stack Web Developer</strong> who transforms ideas into clean, scalable digital products — from pixel-perfect frontends to robust server-side architectures.</p>
+          <p>With deep expertise in the MERN stack, I love crafting applications that are not only functional but also delightful to use. I believe great code is like great writing — clear, purposeful, and elegant.</p>
+          <p>When I'm not coding, I'm exploring new technologies, contributing to open-source, and pushing the boundary of what's possible on the web.</p>
+          <div class="about-stats">
+            <div class="stat"><span class="count" data-target="5">0</span><sup>+</sup><small>Projects</small></div>
+            <div class="stat"><span class="count" data-target="10">0</span><sup>+</sup><small>Technologies</small></div>
+            <div class="stat"><span class="count" data-target="100">0</span><sup>%</sup><small>Dedication</small></div>
+          </div>
+          <a href="#contact" class="btn btn-primary">Hire Me →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section id="skills" class="skills">
+    <div class="container">
+      <div class="section-tag">// skills</div>
+      <h2 class="section-title">What I <em>Know</em></h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <div class="skill-icon">🎨</div>
+          <h3>Frontend</h3>
+          <p>Beautiful, responsive UIs with modern web standards.</p>
+          <div class="tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>React.js</span><span>Tailwind</span><span>Bootstrap</span></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">⚙️</div>
+          <h3>Backend</h3>
+          <p>Scalable server-side logic and robust REST APIs.</p>
+          <div class="tags"><span>Node.js</span><span>Express.js</span><span>REST API</span><span>JWT</span><span>Middleware</span></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">🗄️</div>
+          <h3>Database</h3>
+          <p>Efficient data models for fast, reliable apps.</p>
+          <div class="tags"><span>MongoDB</span><span>MySQL</span><span>Mongoose</span><span>SQL</span></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">🛠️</div>
+          <h3>Tools & DevOps</h3>
+          <p>Streamlined development workflows.</p>
+          <div class="tags"><span>Git</span><span>GitHub</span><span>VS Code</span><span>npm</span><span>Postman</span></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">📱</div>
+          <h3>Responsive Design</h3>
+          <p>Mobile-first experiences on every device.</p>
+          <div class="tags"><span>Flexbox</span><span>CSS Grid</span><span>Media Queries</span><span>Mobile-First</span></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">🔍</div>
+          <h3>SEO & Performance</h3>
+          <p>Optimized, fast, and discoverable web apps.</p>
+          <div class="tags"><span>SEO</span><span>Lighthouse</span><span>Core Web Vitals</span><span>A11y</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section id="projects" class="projects">
+    <div class="container">
+      <div class="section-tag">// projects</div>
+      <h2 class="section-title">My <em>Work</em></h2>
+      <div class="projects-grid">
+
+        <div class="project-card featured-card">
+          <div class="proj-num">01</div>
+          <div class="proj-badge live">🟢 Live</div>
+          <h3>Personal Portfolio Website</h3>
+          <p>A fully responsive portfolio with animated hero, interactive skills showcase, project gallery, and contact form with email notifications. Optimized for SEO and performance with GitHub source code.</p>
+          <div class="proj-stack"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Node.js</span><span>EmailJS</span></div>
+          <div class="proj-links">
+            <a href="https://github.com" target="_blank" class="proj-btn">GitHub →</a>
+            <a href="#" class="proj-btn outline">Live Demo →</a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="proj-num">02</div>
+          <div class="proj-badge wip">🟡 In Progress</div>
+          <h3>Client Lead Management (CRM)</h3>
+          <p>Full-stack Mini CRM with dashboard analytics, lead tracking, JWT auth, role-based access, and CSV export. Built for small businesses to manage clients efficiently.</p>
+          <div class="proj-stack"><span>React.js</span><span>Express.js</span><span>MySQL</span><span>JWT</span></div>
+          <div class="proj-links">
+            <a href="https://github.com" target="_blank" class="proj-btn">GitHub →</a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="proj-num">03</div>
+          <div class="proj-badge live">🟢 Live</div>
+          <h3>Blog Platform</h3>
+          <p>Feature-rich blogging platform with rich text editing, user auth, nested comments, and admin dashboard. Server-side rendered with EJS for SEO.</p>
+          <div class="proj-stack"><span>Node.js</span><span>Express</span><span>MongoDB</span><span>EJS</span></div>
+          <div class="proj-links">
+            <a href="https://github.com" target="_blank" class="proj-btn">GitHub →</a>
+            <a href="#" class="proj-btn outline">Live Demo →</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <div class="section-tag">// contact</div>
+      <h2 class="section-title">Let's <em>Connect</em></h2>
+      <p class="contact-sub">Have a project in mind or just want to say hi? I'd love to hear from you.</p>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="cinfo-item"><span class="cinfo-icon">📧</span><div><small>Email</small><a href="mailto:ruby@email.com">ruby@email.com</a></div></div>
+          <div class="cinfo-item"><span class="cinfo-icon">📞</span><div><small>Phone</small><a href="tel:+91">+91 XXXXX XXXXX</a></div></div>
+          <div class="cinfo-item"><span class="cinfo-icon">🔗</span><div><small>GitHub</small><a href="https://github.com" target="_blank">github.com/ruby</a></div></div>
+          <div class="cinfo-item"><span class="cinfo-icon">💼</span><div><small>LinkedIn</small><a href="https://linkedin.com" target="_blank">linkedin.com/in/ruby</a></div></div>
+        </div>
+        <form id="contactForm" class="contact-form" novalidate>
+          <div class="form-group">
+            <label for="fname">Your Name</label>
+            <input type="text" id="fname" placeholder="Your full name" required />
+            <span class="ferr" id="fnameErr">Please enter your name.</span>
+          </div>
+          <div class="form-group">
+            <label for="femail">Email Address</label>
+            <input type="email" id="femail" placeholder="your@email.com" required />
+            <span class="ferr" id="femailErr">Please enter a valid email.</span>
+          </div>
+          <div class="form-group">
+            <label for="fsubject">Subject</label>
+            <input type="text" id="fsubject" placeholder="What's it about?" required />
+            <span class="ferr" id="fsubjectErr">Please enter a subject.</span>
+          </div>
+          <div class="form-group">
+            <label for="fmessage">Message</label>
+            <textarea id="fmessage" rows="5" placeholder="Tell me about your project..." required></textarea>
+            <span class="ferr" id="fmessageErr">Please enter a message.</span>
+          </div>
+          <button type="submit" class="btn btn-primary full-width" id="submitBtn">Send Message ✉️</button>
+          <div class="form-success" id="formSuccess">✅ Message sent! I'll get back to you soon.</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <span>© 2026 <strong>Ruby</strong>. All rights reserved.</span>
+        <span>Made with ❤️ — HTML · CSS · JavaScript</span>
+        <a href="#home" class="back-top" id="backTop">↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
